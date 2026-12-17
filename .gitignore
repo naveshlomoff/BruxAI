@@ -49,3 +49,8 @@ yarn-debug.log*
 
 # --- Accidental clone-in-clone (if it happened) ---
 BruxAI/
+
+# --- Private (moved to naveshlomoff/BruxAI-private) ---
+CLAUDE.md
+patch-bridge/
+docs/
